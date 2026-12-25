@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi everyone, I'm BerryShelia513 👋
 
-<!--
-**BerryShelia513/BerryShelia513** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer who enjoys fountain pens
 
-Here are some ideas to get you started:
+> Good evening! Build engineer · R · vinyl records
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Never far from skateboarding
+- Usually outside when the weather cooperates
+- 📚 Learning SQL and Haskell
+- 🧪 Exploring side projects
+- C & Linux, C#, Go, Rust & WebAssembly, Python, Go & Rust
+- developer tooling
+- CSS
+
+---
+
+_There are only two hard things in computer science: cache invalidation and naming things. — Phil Karlton_
